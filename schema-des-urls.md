@@ -1,0 +1,12 @@
+Les url actuelles sont de la forme : 
+
+http://www.iherbarium.fr/observation/data/Galinsoga-parviflora-Cav-17519
+apres /observation/data/, seul le code final apres le tiret est utilisé
+cette url affiche une synthèse de l'observation
+
+des urls de type affichent les images avec l'auteur et la licence
+http://www.iherbarium.fr/scripts/large.php?name=photo_39930_observation_17570.jpg
+
+les appels 
+http://www.iherbarium.fr/?addzoom=1&area_limitation=circle:-37.79999,145.0129,0.04
+rajoutent des informations dans cookies ou variables de session (durée 24h), qui filtrent ensuite toutes les requetes
